@@ -9,5 +9,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: "5.0.x"
       - name: Derle
         run: dotnet build MyReCapProject.sln
